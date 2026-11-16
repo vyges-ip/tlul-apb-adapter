@@ -3,7 +3,7 @@ upstream:
   type: "standalone"
   repo: https://github.com/vyges/tlul-apb-adapter
   branch: main
-  commit: 7fca2c5e26fbe038fd9355335f3011afd2bd68d5
+  commit: 012d1d6478fe98080c01fc4ff9dd5b52e5a15423
 import:
   rtl:
     - path: "rtl"
